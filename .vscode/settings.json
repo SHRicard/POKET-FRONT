@@ -1,0 +1,16 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  // FRONTEND: barra de estado azul, para distinguir esta ventana del back (verde).
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#1D4ED8",
+    "statusBar.foreground": "#FFFFFF",
+    "statusBarItem.remoteBackground": "#1E40AF",
+    "statusBarItem.remoteForeground": "#FFFFFF",
+    "commandCenter.foreground": "#60A5FA",
+    "commandCenter.activeForeground": "#93C5FD"
+  }
+}

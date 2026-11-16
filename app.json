@@ -1,0 +1,97 @@
+{
+  "expo": {
+    "name": "useTeam Pocket",
+    "slug": "voice-notes",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "useteampocket",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.useteam.pocket",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "useTeam Pocket usa el micrófono para grabar notas de voz.",
+        "NSBluetoothAlwaysUsageDescription": "useTeam Pocket usa Bluetooth para conectarse a tu grabadora y sincronizar sus grabaciones."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#05070D",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.useteam.pocket"
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#05070D",
+          "image": "./assets/images/launch-logo.png",
+          "imageWidth": 156
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "useTeam Pocket usa el micrófono para grabar notas de voz.",
+          "recordAudioAndroid": true,
+          "enableBackgroundRecording": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-secure-store",
+      "expo-document-picker",
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "useTeam Pocket lee tu calendario para ponerle a cada grabación el nombre de la reunión y sus invitados.",
+          "remindersPermission": "useTeam Pocket solo usa tu calendario: no lee ni modifica tus recordatorios."
+        }
+      ],
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "neverForLocation": false,
+          "bluetoothAlwaysPermission": "useTeam Pocket usa Bluetooth para conectarse a tu grabadora y sincronizar sus grabaciones."
+        }
+      ],
+      "expo-asset",
+      "@react-native-google-signin/google-signin",
+      [
+        "expo-navigation-bar",
+        {
+          "enforceContrast": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
